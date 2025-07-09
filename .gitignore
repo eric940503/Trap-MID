@@ -3,3 +3,14 @@ __pycache__
 
 scripts
 *.local.*
+venv/
+*.pth
+*.pt
+*.png
+*.jpg
+.ipynb_checkpoints/
+/results/
+/saved_models/
+*.pyc
+*.egg-info/
+*.safetensors
